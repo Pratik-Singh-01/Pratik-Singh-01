@@ -20,12 +20,24 @@
 
 ---
 
+### 🌐 Portfolio Website
+
+<p>
+  <a href="https://pratik-singh-portfolio-nine.vercel.app">
+    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-pratik--singh--portfolio--nine.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+  </a>
+</p>
+
+Explore my projects, skills, and experience live at **[pratik-singh-portfolio-nine.vercel.app](https://pratik-singh-portfolio-nine.vercel.app)**.
+
+---
+
 ### 👋 About Me
 
-- 🌱 Building practical, user-focused products across **Web**, **Mobile**, and **AI/ML**
-- 🚀 Recently shipped **[Farmlink](https://github.com/Pratik-Singh-01/Farmlink)** — a Flutter + Firebase + Gemini AI platform giving farmers direct market access
-- 💻 Crafting clean full-stack web apps with **Next.js, TypeScript, Tailwind CSS, Prisma & PostgreSQL**
-- 🧠 Practicing Data Structures & Algorithms in **C++** and exploring **MLOps** pipelines in **Python**
+- 🌱 Building practical, user-focused products across **Software Development**, **Machine Learning**, and **Cloud & DevOps**
+- 🚀 Recently shipped **[Farmlink](https://github.com/Pratik-Singh-01/Farmlink)** — a Flutter + Firebase platform giving farmers direct market access
+- 💻 Crafting clean full-stack web apps with **Next.js, TypeScript, REST APIs, SQL & NoSQL**
+- 🧠 Strong foundation in **DSA (C++), OOPs, DBMS, OS & Computer Networks**, plus **MLOps** pipelines in **Python**
 
 ---
 
@@ -37,6 +49,7 @@
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
 </p>
 
@@ -47,15 +60,24 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/DevOps-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="DevOps" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/DSA-00599C?style=for-the-badge&logo=leetcode&logoColor=white" alt="DSA" />
+  <img src="https://img.shields.io/badge/OOPs-6366F1?style=for-the-badge" alt="OOPs" />
+  <img src="https://img.shields.io/badge/DBMS-0F766E?style=for-the-badge" alt="DBMS" />
+  <img src="https://img.shields.io/badge/OS-334155?style=for-the-badge&logo=linux&logoColor=white" alt="OS" />
+  <img src="https://img.shields.io/badge/Computer%20Networks-1D4ED8?style=for-the-badge" alt="CN" />
 </p>
 
 ---
@@ -64,12 +86,10 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[🌾 Farmlink](https://github.com/Pratik-Singh-01/Farmlink)** | `Flutter` `Dart` `Firebase` `Gemini AI` | Direct market access for farmers with AI quality grading, smart pricing & multilingual support |
-| **[💼 jobtrackr](https://github.com/Pratik-Singh-01/jobtrackr)** | `MongoDB` `Express` `React` `Node.js` | Full-stack MERN job application tracker with JWT authentication & interactive dashboard |
-| **[🌐 portfolio](https://github.com/Pratik-Singh-01/portfolio)** | `Next.js` `TypeScript` `Tailwind` `Prisma` | Minimalist personal portfolio backed by PostgreSQL, Prisma & a private admin area |
-| **[🧾 Invoxa](https://github.com/Pratik-Singh-01/Invoxa)** | `TypeScript` | Modern invoicing & billing web application |
-| **[⚙️ MlOps-Project](https://github.com/Pratik-Singh-01/MlOps-Project)** | `Python` `MLOps` | End-to-end machine learning operations pipeline |
-| **[🧩 Leetcode-DSA](https://github.com/Pratik-Singh-01/Leetcode-DSA)** | `C++` | Curated DSA solutions for coding interviews |
+| **[🏥 SwasthyaConnect](https://github.com/Pratik-Singh-01/Swasthya-Connect)** | `Python` `Healthcare` `ML` | Smart healthcare connectivity & patient-doctor platform |
+| **[🌾 Farmlink](https://github.com/Pratik-Singh-01/Farmlink)** | `Flutter` `Dart` `Firebase` `AI` | Direct market access for farmers with AI quality grading, smart pricing & multilingual support |
+| **[⚙️ MlOps-Project](https://github.com/Pratik-Singh-01/MlOps-Project)** | `Python` `MLOps` `DevOps` | End-to-end machine learning operations pipeline |
+| **[🧾 Invoxa](https://github.com/Pratik-Singh-01/Invoxa)** | `TypeScript` `Full-Stack` | Modern invoicing & billing web application |
 
 ---
 
